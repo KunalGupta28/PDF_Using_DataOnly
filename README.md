@@ -8,7 +8,7 @@ Learning an Unknown Probability Density Function Using Generative Adversarial Ne
 
 ## 📂 Dataset
 
-* **Dataset:** India Air Quality Data
+* **Dataset:** India Air Quality Data (Dataset link: https://www.kaggle.com/datasets/shrutibhargava94/india-air-quality-data)
 * **Feature Used:** NO₂ (Nitrogen Dioxide) concentration
 * **Source:** Kaggle
 * Only the **NO₂ column** is used as the base variable (x)
