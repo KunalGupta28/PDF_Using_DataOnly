@@ -180,4 +180,4 @@ It highlights how adversarial learning can be used for **density modeling withou
 
 ## 📌 Author
 
-Assignment-2 — Probability Density Learning using GAN
+Assignment-2 — https://github.com/KunalGupta28/PDF_Using_DataOnly.git
